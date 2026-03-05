@@ -34,7 +34,7 @@ export default function Jesus() {
   return (
     <div className="w-full min-h-screen pb-20">
       <section className="relative h-[80vh] w-full flex justify-center items-center overflow-hidden">
-        <div className="absolute inset-0 bg-[url('witness.jpg')] bg-cover bg-center z-[-2]"></div>
+        <div className="absolute inset-0 bg-[url('/witness.jpg')] bg-cover bg-center z-[-2]"></div>
         <div className="absolute inset-0 bg-black/70 z-[-1]"></div>
         <div className="absolute bottom-0 left-0 w-full h-48 bg-gradient-to-t from-black to-transparent z-0 pointer-events-none"></div>
         
