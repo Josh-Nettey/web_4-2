@@ -24,7 +24,11 @@ export default function Navbar() {
 
   return (
     <header className={cn(
+<<<<<<< HEAD
       "fixed bg-white/40 backdrop-blur-md left-1/2 -translate-x-1/2 flex justify-between items-center px-[5%] z-[100] transition-all duration-500 ease-out",
+=======
+      "fixed left-1/2 -translate-x-1/2 flex justify-between items-center px-[5%] z-[100] transition-all duration-500 ease-out",
+>>>>>>> 2bd5d4b0abfaa43cda14c616abe6f054b7aa4b72
       // Rest state at top of page
       "top-0 w-full py-6 bg-transparent border-b border-white/5",
       // Scrolled state or when mobile menu is open - Apple Glass Pod
